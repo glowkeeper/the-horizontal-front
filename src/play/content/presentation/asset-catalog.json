@@ -124,7 +124,7 @@
       "id": "management-early-pressure-pose",
       "file": "episodes/the-alarm/characters/management/management-early-pressure-pose.png",
       "origin": "ai-generated",
-      "status": "prototype-placeholder",
+      "status": "production-approved",
       "creator": "OpenArt AI image generation (GPT Image 2), directed by the project maintainer and Claude",
       "generatedAt": "2026-12-02",
       "generationTool": "OpenArt AI MCP connector, GPT Image 2 image-to-image (medium quality, 1K tier, 4:5, 1024x1280), local chroma-key removal, registration and console compositing",
@@ -136,14 +136,14 @@
         "The full-resolution pre-matte master is kept at docs/art/production/sources/management-early-pressure-pose-v2-chroma.png."
       ],
       "licence": "CC-BY-SA-4.0",
-      "replacement": "awaiting-replacement",
-      "replacementNotes": "Regenerated on 2 December 2026 as part of issues #37 and #27: the riveted console is now the rest pose's console composited unchanged into this pose. Management was re-drawn by the generator, so details of expression and costume differ from the previous drawing and need checking against the production sheet in play. Awaiting the maintainer's perceptual acceptance in play before it can be marked production-approved; that is a human judgement and is not inferred from the automated checks. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
+      "replacement": "none",
+      "replacementNotes": "Regenerated on 2 December 2026 as part of issues #37 and #27: the riveted console is now the rest pose's console composited unchanged into this pose. Management was re-drawn by the generator, so details of expression and costume differ from the previous drawing and need checking against the production sheet in play. Production-approved on 2 December 2026 following the maintainer's perceptual acceptance in play. Nothing is outstanding on the asset itself. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
     },
     {
       "id": "management-high-pressure-pose",
       "file": "episodes/the-alarm/characters/management/management-high-pressure-pose.png",
       "origin": "ai-generated",
-      "status": "prototype-placeholder",
+      "status": "production-approved",
       "creator": "OpenArt AI image generation (GPT Image 2), directed by the project maintainer and Claude",
       "generatedAt": "2026-12-02",
       "generationTool": "OpenArt AI MCP connector, GPT Image 2 image-to-image (medium quality, 1K tier, 4:5, 1024x1280), local chroma-key removal, registration and console compositing",
@@ -155,14 +155,14 @@
         "The full-resolution pre-matte master is kept at docs/art/production/sources/management-high-pressure-pose-v2-chroma.png."
       ],
       "licence": "CC-BY-SA-4.0",
-      "replacement": "awaiting-replacement",
-      "replacementNotes": "Regenerated on 2 December 2026 as part of issues #37 and #27: the riveted console is now the rest pose's console composited unchanged into this pose. Management was re-drawn by the generator, so details of expression and costume differ from the previous drawing and need checking against the production sheet in play. Awaiting the maintainer's perceptual acceptance in play before it can be marked production-approved; that is a human judgement and is not inferred from the automated checks. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
+      "replacement": "none",
+      "replacementNotes": "Regenerated on 2 December 2026 as part of issues #37 and #27: the riveted console is now the rest pose's console composited unchanged into this pose. Management was re-drawn by the generator, so details of expression and costume differ from the previous drawing and need checking against the production sheet in play. Production-approved on 2 December 2026 following the maintainer's perceptual acceptance in play. Nothing is outstanding on the asset itself. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
     },
     {
       "id": "management-lifting-pose",
       "file": "episodes/the-alarm/characters/management/management-lifting-pose.png",
       "origin": "ai-generated",
-      "status": "prototype-placeholder",
+      "status": "production-approved",
       "creator": "OpenArt AI image generation (GPT Image 2), directed by the project maintainer and Claude",
       "generatedAt": "2026-12-02",
       "generationTool": "OpenArt AI MCP connector, GPT Image 2 image-to-image (medium quality, 1K tier, 4:5, 1024x1280), local chroma-key removal, registration and console compositing",
@@ -174,8 +174,8 @@
         "The full-resolution pre-matte master is kept at docs/art/production/sources/management-lifting-pose-v2-chroma.png."
       ],
       "licence": "CC-BY-SA-4.0",
-      "replacement": "awaiting-replacement",
-      "replacementNotes": "Regenerated on 2 December 2026 as part of issues #37 and #27: the riveted console is now the rest pose's console composited unchanged into this pose. Management was re-drawn by the generator, so details of expression and costume differ from the previous drawing and need checking against the production sheet in play. Awaiting the maintainer's perceptual acceptance in play before it can be marked production-approved; that is a human judgement and is not inferred from the automated checks. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
+      "replacement": "none",
+      "replacementNotes": "Regenerated on 2 December 2026 as part of issues #37 and #27: the riveted console is now the rest pose's console composited unchanged into this pose. Management was re-drawn by the generator, so details of expression and costume differ from the previous drawing and need checking against the production sheet in play. Production-approved on 2 December 2026 following the maintainer's perceptual acceptance in play. Nothing is outstanding on the asset itself. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
     },
     {
       "id": "the-alarm-resistance-states-rest",
@@ -202,7 +202,7 @@
       "id": "the-alarm-resistance-states-early-pressure",
       "file": "episodes/the-alarm/resistance-states/early-pressure.png",
       "origin": "ai-generated",
-      "status": "prototype-placeholder",
+      "status": "production-approved",
       "creator": "OpenArt AI image generation (GPT Image 2), directed by the project maintainer and Claude",
       "generatedAt": "2026-12-02",
       "generationTool": "OpenArt AI MCP connector, GPT Image 2 image-to-image (high quality, 2K tier, 1:1, 1360x1360), local chroma-key removal and registration",
@@ -214,14 +214,14 @@
         "The full-resolution pre-matte master is kept at docs/art/production/sources/bed-early-pressure-v2-chroma.png."
       ],
       "licence": "CC-BY-SA-4.0",
-      "replacement": "awaiting-replacement",
-      "replacementNotes": "Regenerated on 2 December 2026 as part of issue #37 so the bed is a rigid object tilted about one planted foot rather than redrawn per state; it overlaps the rest-state bed far more closely than the previous drawing once un-tilted. Awaiting the maintainer's perceptual acceptance in play before it can be marked production-approved; that is a human judgement and is not inferred from the automated checks. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
+      "replacement": "none",
+      "replacementNotes": "Regenerated on 2 December 2026 as part of issue #37 so the bed is a rigid object tilted about one planted foot rather than redrawn per state; it overlaps the rest-state bed far more closely than the previous drawing once un-tilted. Production-approved on 2 December 2026 following the maintainer's perceptual acceptance in play. Nothing is outstanding on the asset itself. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
     },
     {
       "id": "the-alarm-resistance-states-high-pressure",
       "file": "episodes/the-alarm/resistance-states/high-pressure.png",
       "origin": "ai-generated",
-      "status": "prototype-placeholder",
+      "status": "production-approved",
       "creator": "OpenArt AI image generation (GPT Image 2), directed by the project maintainer and Claude",
       "generatedAt": "2026-12-02",
       "generationTool": "OpenArt AI MCP connector, GPT Image 2 image-to-image (high quality, 2K tier, 1:1, 1360x1360), local chroma-key removal and registration",
@@ -233,14 +233,14 @@
         "The full-resolution pre-matte master is kept at docs/art/production/sources/bed-high-pressure-v2-chroma.png."
       ],
       "licence": "CC-BY-SA-4.0",
-      "replacement": "awaiting-replacement",
-      "replacementNotes": "Regenerated on 2 December 2026 as part of issue #37 so the bed is a rigid object tilted about one planted foot rather than redrawn per state; it overlaps the rest-state bed far more closely than the previous drawing once un-tilted. Awaiting the maintainer's perceptual acceptance in play before it can be marked production-approved; that is a human judgement and is not inferred from the automated checks. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
+      "replacement": "none",
+      "replacementNotes": "Regenerated on 2 December 2026 as part of issue #37 so the bed is a rigid object tilted about one planted foot rather than redrawn per state; it overlaps the rest-state bed far more closely than the previous drawing once un-tilted. Production-approved on 2 December 2026 following the maintainer's perceptual acceptance in play. Nothing is outstanding on the asset itself. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
     },
     {
       "id": "the-alarm-resistance-states-final-pressure",
       "file": "episodes/the-alarm/resistance-states/final-pressure.png",
       "origin": "ai-generated",
-      "status": "prototype-placeholder",
+      "status": "production-approved",
       "creator": "OpenArt AI image generation (GPT Image 2), directed by the project maintainer and Claude",
       "generatedAt": "2026-12-02",
       "generationTool": "OpenArt AI MCP connector, GPT Image 2 image-to-image (high quality, 2K tier, 1:1, 1360x1360), local chroma-key removal and registration",
@@ -252,8 +252,8 @@
         "The full-resolution pre-matte master is kept at docs/art/production/sources/bed-final-pressure-v2-chroma.png."
       ],
       "licence": "CC-BY-SA-4.0",
-      "replacement": "awaiting-replacement",
-      "replacementNotes": "Regenerated on 2 December 2026 as part of issue #37 so the bed is a rigid object tilted about one planted foot rather than redrawn per state; it overlaps the rest-state bed far more closely than the previous drawing once un-tilted. Awaiting the maintainer's perceptual acceptance in play before it can be marked production-approved; that is a human judgement and is not inferred from the automated checks. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
+      "replacement": "none",
+      "replacementNotes": "Regenerated on 2 December 2026 as part of issue #37 so the bed is a rigid object tilted about one planted foot rather than redrawn per state; it overlaps the rest-state bed far more closely than the previous drawing once un-tilted. Production-approved on 2 December 2026 following the maintainer's perceptual acceptance in play. Nothing is outstanding on the asset itself. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
     }
   ]
 }
