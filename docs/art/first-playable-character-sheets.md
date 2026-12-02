@@ -232,7 +232,9 @@ The riveted console is fixed furniture and must not move between states.
 Measurement confirmed it is drawn at a consistent size throughout — plinth
 widths of 158, 154, 152 and 153 pixels — so registration is a translation
 problem only. Both new states were translated until their console plinth
-matched the rest pose within one pixel.
+matched the rest pose within one pixel. (Superseded on 2 December 2026: the
+console is now the rest pose's own drawing composited unchanged into the other
+poses, so the match is exact rather than within a pixel.)
 
 The accepted `management-lifting-pose` was initially left unmodified, and its
 console therefore sat about 13 pixels right and 36 pixels below the other three.

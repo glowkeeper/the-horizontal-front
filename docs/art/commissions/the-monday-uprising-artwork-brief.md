@@ -231,10 +231,12 @@ machinery and what it does to the room.
 
 **The console is fixed furniture.** It is bolted down. It must be identical
 across all four poses — same position, same scale, same angle, same pipework,
-same paper spool, same plinth width. In the current artwork it is not: it was
-redrawn from scratch for each pose and its plinth measures 158, 154, 152 and 153
-pixels across the four. In play the machine very slightly breathes. Fixing that
-is part of this job.
+same paper spool, same plinth width. It was originally redrawn from scratch for
+each pose (its plinth measured 158, 154, 152 and 153 pixels), so in play the
+machine very slightly breathed. On 2 December 2026 the project fixed that
+without an artist: the box and plinth of the rest pose are now pasted unchanged
+into the other three poses (issue #27). Any replacement artwork must keep that
+property.
 
 The lever genuinely moves — it is the thing being hauled — so it changes between
 poses. Everything else about the machine does not.
