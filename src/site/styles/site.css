@@ -253,7 +253,7 @@ nav [aria-current="page"] {
 }
 
 .hero.compact {
-  max-width: 52rem;
+  max-width: 100%;
 }
 
 .eyebrow {
@@ -271,7 +271,6 @@ p {
 }
 
 h1 {
-  max-width: 13ch;
   font-size: clamp(3rem, 10vw, 7rem);
   line-height: 0.94;
   letter-spacing: -0.055em;
@@ -282,7 +281,6 @@ h1 {
 }
 
 h2 {
-  max-width: 24ch;
   font-size: clamp(2rem, 5vw, 3.75rem);
   line-height: 1.05;
   letter-spacing: -0.035em;
@@ -293,14 +291,12 @@ h3 {
 }
 
 .brief {
-  max-width: 35ch;
   font-size: clamp(1.5rem, 3vw, 2.25rem);
   font-weight: 700;
   line-height: 1.25;
 }
 
 .lede {
-  max-width: 54ch;
   font-size: 1.15rem;
 }
 
