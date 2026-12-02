@@ -21,9 +21,9 @@
       "dangerAngleDegrees": -34,
       "states": [
         { "minimumDanger": 0, "asset": { "source": "episode", "id": "the-alarm-resistance-states-rest" }, "drawnAngleDegrees": 0 },
-        { "minimumDanger": 0.28, "asset": { "source": "episode", "id": "the-alarm-resistance-states-early-pressure" }, "drawnAngleDegrees": -15.7 },
-        { "minimumDanger": 0.58, "asset": { "source": "episode", "id": "the-alarm-resistance-states-high-pressure" }, "drawnAngleDegrees": -19.9 },
-        { "minimumDanger": 0.9, "asset": { "source": "episode", "id": "the-alarm-resistance-states-final-pressure" }, "drawnAngleDegrees": -28.2 }
+        { "minimumDanger": 0.28, "asset": { "source": "episode", "id": "the-alarm-resistance-states-early-pressure" }, "drawnAngleDegrees": -7.1 },
+        { "minimumDanger": 0.58, "asset": { "source": "episode", "id": "the-alarm-resistance-states-high-pressure" }, "drawnAngleDegrees": -12.9 },
+        { "minimumDanger": 0.9, "asset": { "source": "episode", "id": "the-alarm-resistance-states-final-pressure" }, "drawnAngleDegrees": -21.7 }
       ],
       "transition": {
         "crossfadeDurationMs": 150,

@@ -118,64 +118,64 @@
       ],
       "licence": "CC-BY-SA-4.0",
       "replacement": "awaiting-human-authorship",
-      "replacementNotes": "Production-approved on 16 August 2026 following the maintainer's perceptual acceptance of the four-state progression in play. Management is the recurring boss and therefore identity-critical work approved without the human refinement pass that AGENTS.md and issue #22 prefer; that decision and its reasoning are recorded on issue #22. The riveted console is nominally fixed furniture but is redrawn by the generator in each state, its plinth measuring between 152 and 158 pixels across the four; position was registered by translation, the drawn object itself was not reconciled. AI-generated under maintainer art direction and integrated without a human repainting pass, so its human authorship is thin; that is recorded as a known limitation of this release rather than resolved."
+      "replacementNotes": "Production-approved on 16 August 2026 following the maintainer's perceptual acceptance of the four-state progression in play. Management is the recurring boss and therefore identity-critical work approved without the human refinement pass that AGENTS.md and issue #22 prefer; that decision and its reasoning are recorded on issue #22. Its riveted console is the canonical drawing that the other three poses now reuse unchanged (issue #27). AI-generated under maintainer art direction and integrated without a human repainting pass, so its human authorship is thin; that is recorded as a known limitation of this release rather than resolved."
     },
     {
       "id": "management-early-pressure-pose",
       "file": "episodes/the-alarm/characters/management/management-early-pressure-pose.png",
       "origin": "ai-generated",
-      "status": "production-approved",
-      "creator": "OpenArt AI image generation, directed by the project maintainer and Claude",
-      "generatedAt": "2026-08-15",
-      "generationTool": "OpenArt AI MCP connector, GPT Image 2 image-to-image at 1344x1680 on a flat chroma field, local chroma-key removal and registration",
-      "prompt": "Using the two supplied references as the absolute authority for identity, costume, apparatus, camera, scale and rendering, create one coherent complete Management pose for the earliest stage of effort, between the resting pose (reference 1) and the straining lifting pose (reference 2). He has committed to the work but it has barely begun: the paperwork is released and hangs from its clips, both hands have closed around the brass lever, and the lever has moved only slightly from its idle upright angle. The stance is still largely upright, weight just beginning to shift onto the rear foot. Expression is brittle professional confidence hardening into concentration - brows down, mouth set, jaw firm; no shouting, no bared clenched teeth, and no sweat at all. Preserve exactly the pinstripe three-piece suit with brass-buckled utility pouches, the pocket watch, the printed receipt strips, the wire-rimmed glasses, the slicked dark hair, and the riveted brass-and-iron console with the paper roll spilling from its left face. Keep the console at identical position, scale and ground contact as both references; keep the figure facing left at the same framing and height. Same editorial cartoon line, ink texture and warm lamp-lit palette. Isolated on flat #00ff00, no detached parts, no room, bed, furniture, text, logo, signature or watermark, and no resemblance to any real person.",
+      "status": "prototype-placeholder",
+      "creator": "OpenArt AI image generation (GPT Image 2), directed by the project maintainer and Claude",
+      "generatedAt": "2026-12-02",
+      "generationTool": "OpenArt AI MCP connector, GPT Image 2 image-to-image (medium quality, 1K tier, 4:5, 1024x1280), local chroma-key removal, registration and console compositing",
+      "prompt": "Two reference images. Image 1 is the pose to keep: Management with his body, face, clothes, hands and lever grip unchanged. Image 2 shows the canonical riveted brass-and-iron paper-spool console. Edit image 1 so that the console, its plinth, pipework, paper spool and lever base are drawn EXACTLY as in image 2: the same viewing angle, the same proportions, the same pipe routing and the same spool length, at the same position and scale on the canvas as in image 1. Only the lever shaft may stay tilted as in image 1, and his hands still grip the ball handles. Keep the flat pure green background, same canvas, no floor, no shadow, no text. Reference 1: the shipped early-pressure pose flattened onto #00ff00. Reference 2: the shipped management-rest-pose flattened onto #00ff00.",
       "edits": [
-        "Supplied the accepted rest and lifting poses as the two image-to-image references so identity, costume and apparatus carry across the state sequence.",
-        "Keyed the chroma field locally with a soft matte sampled from the rendered background and a green despill.",
-        "Registered the fixed apparatus by translating the drawing 17 pixels left and 31 pixels up so its console plinth matches the rest pose within one pixel.",
-        "Resampled from 1344x1680 to 680x850, twice the authored part size, because the canvas backing store is fixed at the design resolution. The full-resolution master is preserved outside the shipped tree."
+        "Re-drew the pose against the rest pose as the canonical console reference, so the figure and lever are inherited from the shipped pose and the console is pulled toward the canonical drawing.",
+        "Keyed the chroma field locally with a soft matte and despill, resampled from 1024x1280 to 680x850 and registered by scale and translation against the rest pose's console box and plinth (normalised cross-correlation).",
+        "Replaced the box and plinth with the console from management-rest-pose, pasted pixel for pixel, so the fixed furniture is identical in every pose by construction rather than by careful copying: 0 of 46,169 opaque console pixels differ from the rest pose. The lever shaft and everything above the box top stay as generated because the lever moves. See docs/art/concepts/ai-first-experiment-2026-12/polish_console.py.",
+        "The full-resolution pre-matte master is kept at docs/art/production/sources/management-early-pressure-pose-v2-chroma.png."
       ],
       "licence": "CC-BY-SA-4.0",
-      "replacement": "awaiting-human-authorship",
-      "replacementNotes": "Production-approved on 16 August 2026 following the maintainer's perceptual acceptance of the four-state progression in play. Identity-critical work approved without a human refinement pass, as recorded on issue #22. The riveted console is nominally fixed furniture but is redrawn by the generator in each state, its plinth measuring between 152 and 158 pixels across the four; position was registered by translation, the drawn object itself was not reconciled. AI-generated under maintainer art direction and integrated without a human repainting pass, so its human authorship is thin; that is recorded as a known limitation of this release rather than resolved."
+      "replacement": "awaiting-replacement",
+      "replacementNotes": "Regenerated on 2 December 2026 as part of issues #37 and #27: the riveted console is now the rest pose's console composited unchanged into this pose. Management was re-drawn by the generator, so details of expression and costume differ from the previous drawing and need checking against the production sheet in play. Awaiting the maintainer's perceptual acceptance in play before it can be marked production-approved; that is a human judgement and is not inferred from the automated checks. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
     },
     {
       "id": "management-high-pressure-pose",
       "file": "episodes/the-alarm/characters/management/management-high-pressure-pose.png",
       "origin": "ai-generated",
-      "status": "production-approved",
-      "creator": "OpenArt AI image generation, directed by the project maintainer and Claude",
-      "generatedAt": "2026-08-15",
-      "generationTool": "OpenArt AI MCP connector, GPT Image 2 image-to-image at 1344x1680 on a flat chroma field, local chroma-key removal and registration",
-      "prompt": "Using the three supplied references as the absolute authority for identity, costume, apparatus, camera, scale and rendering, create one coherent complete Management pose for sustained hard effort. It is the third of four states: reference 1 is rest, reference 3 is the earliest stage of effort, reference 2 is the final full-tilt strain. This new pose must sit clearly beyond reference 3 and just as clearly short of reference 2. Both hands haul the brass lever roughly halfway down from upright - noticeably further than reference 3, but not yet reference 2's deep angle. The torso leans back into the pull, the front leg is braced and the rear foot planted, and the released paperwork swings outward with the movement. Expression is strained determination: brows hard down, face flushed, teeth only just showing in a tight grimace rather than reference 2's wide bared snarl, with a few clearly readable sweat beads at the temple and brow but none of reference 2's flying droplet spray. Copy the riveted brass-and-iron console, its plinth, its pipework and the paper roll spilling from its left face exactly as they appear in reference 1, at identical position, scale and ground contact; the machine is fixed furniture and must not grow, shrink or change detail between states. Reproduce the lever pivot housing exactly as reference 1 draws it. Preserve exactly the pinstripe three-piece suit with brass-buckled utility pouches, the checked waistcoat, the dotted tie, the pocket watch, the printed receipt strips, the wire-rimmed glasses and the slicked dark hair. Keep the figure facing left at the same framing, height and ground line as all three references. Same editorial cartoon line, ink texture and warm lamp-lit palette. Isolated on flat #00ff00, no detached parts, no room, bed, furniture, text, logo, signature or watermark, and no resemblance to any real person.",
+      "status": "prototype-placeholder",
+      "creator": "OpenArt AI image generation (GPT Image 2), directed by the project maintainer and Claude",
+      "generatedAt": "2026-12-02",
+      "generationTool": "OpenArt AI MCP connector, GPT Image 2 image-to-image (medium quality, 1K tier, 4:5, 1024x1280), local chroma-key removal, registration and console compositing",
+      "prompt": "Two reference images. Image 1 is the pose to keep: Management with his body, face, clothes, hands and lever grip unchanged. Image 2 shows the canonical riveted brass-and-iron paper-spool console. Edit image 1 so that the console, its plinth, pipework, paper spool and lever base are drawn EXACTLY as in image 2: the same viewing angle, the same proportions, the same pipe routing and the same spool length, at the same position and scale on the canvas as in image 1. Only the lever shaft may stay tilted as in image 1, and his hands still grip the ball handles. Keep the flat pure green background, same canvas, no floor, no shadow, no text. Reference 1: the shipped high-pressure pose flattened onto #00ff00. Reference 2: the shipped management-rest-pose flattened onto #00ff00.",
       "edits": [
-        "Supplied the accepted rest and lifting poses and the accepted early-pressure state as three image-to-image references, so the pose is bounded on both sides and cannot collapse into either neighbouring state.",
-        "Keyed the chroma field locally with a soft matte sampled from the rendered background and a green despill.",
-        "Registered the fixed apparatus by translating the drawing 37 pixels left and 46 pixels up so its console plinth matches the rest pose within one pixel.",
-        "Resampled from 1344x1680 to 680x850, twice the authored part size, because the canvas backing store is fixed at the design resolution. The full-resolution master is preserved outside the shipped tree."
+        "Re-drew the pose against the rest pose as the canonical console reference, so the figure and lever are inherited from the shipped pose and the console is pulled toward the canonical drawing.",
+        "Keyed the chroma field locally with a soft matte and despill, resampled from 1024x1280 to 680x850 and registered by scale and translation against the rest pose's console box and plinth (normalised cross-correlation).",
+        "Replaced the box and plinth with the console from management-rest-pose, pasted pixel for pixel, so the fixed furniture is identical in every pose by construction rather than by careful copying: 0 of 46,169 opaque console pixels differ from the rest pose. The lever shaft and everything above the box top stay as generated because the lever moves. See docs/art/concepts/ai-first-experiment-2026-12/polish_console.py.",
+        "The full-resolution pre-matte master is kept at docs/art/production/sources/management-high-pressure-pose-v2-chroma.png."
       ],
       "licence": "CC-BY-SA-4.0",
-      "replacement": "awaiting-human-authorship",
-      "replacementNotes": "Production-approved on 16 August 2026 following the maintainer's perceptual acceptance of the four-state progression in play. Identity-critical work approved without a human refinement pass, as recorded on issue #22. The riveted console is nominally fixed furniture but is redrawn by the generator in each state, its plinth measuring between 152 and 158 pixels across the four; position was registered by translation, the drawn object itself was not reconciled. AI-generated under maintainer art direction and integrated without a human repainting pass, so its human authorship is thin; that is recorded as a known limitation of this release rather than resolved."
+      "replacement": "awaiting-replacement",
+      "replacementNotes": "Regenerated on 2 December 2026 as part of issues #37 and #27: the riveted console is now the rest pose's console composited unchanged into this pose. Management was re-drawn by the generator, so details of expression and costume differ from the previous drawing and need checking against the production sheet in play. Awaiting the maintainer's perceptual acceptance in play before it can be marked production-approved; that is a human judgement and is not inferred from the automated checks. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
     },
     {
       "id": "management-lifting-pose",
       "file": "episodes/the-alarm/characters/management/management-lifting-pose.png",
       "origin": "ai-generated",
-      "status": "production-approved",
-      "creator": "OpenAI image generation tool, directed by the project maintainer and Codex",
-      "generatedAt": "2026-08-14",
-      "generationTool": "OpenAI built-in image generation (gpt-image-2), local chroma-key removal",
-      "prompt": "Using the accepted Management production sheet and matching rest pose as identity, apparatus and framing references, create one coherent complete high-danger pose actively lifting the bed by hauling the connected brass lever downward with both hands, feet braced and torso straining; show comic wounded fury, clenched teeth and clearly readable sweat droplets; isolated on flat #00ff00 with no detached parts, room, text, logo or watermark.",
+      "status": "prototype-placeholder",
+      "creator": "OpenArt AI image generation (GPT Image 2), directed by the project maintainer and Claude",
+      "generatedAt": "2026-12-02",
+      "generationTool": "OpenArt AI MCP connector, GPT Image 2 image-to-image (medium quality, 1K tier, 4:5, 1024x1280), local chroma-key removal, registration and console compositing",
+      "prompt": "Two reference images. Image 1 is the pose to keep: Management with his body, face, clothes, hands and lever grip unchanged. Image 2 shows the canonical riveted brass-and-iron paper-spool console. Edit image 1 so that the console, its plinth, pipework, paper spool and lever base are drawn EXACTLY as in image 2: the same viewing angle, the same proportions, the same pipe routing and the same spool length, at the same position and scale on the canvas as in image 1. Only the lever shaft may stay tilted as in image 1, and his hands still grip the ball handles. Keep the flat pure green background, same canvas, no floor, no shadow, no text. Reference 1: the shipped lifting pose flattened onto #00ff00. Reference 2: the shipped management-rest-pose flattened onto #00ff00.",
       "edits": [
-        "Removed the chroma field locally with a soft matte and despill.",
-        "Preserved the displaced connected lever, braced stance and sweat as the authored exertion state.",
-        "Resampled from 1122x1402 to 680x850, twice the authored part size, because the canvas backing store is fixed at the design resolution. The full-resolution master is preserved outside the shipped tree.",
-        "Registered the fixed apparatus on 16 August 2026 by translating the drawing 13 pixels left and 36 pixels up, bringing its console into line with the other three states after the maintainer saw the remaining jump in play. The drawing itself is untouched; this is a whole-canvas translation with no repainting, resampling or recolouring."
+        "Re-drew the pose against the rest pose as the canonical console reference, so the figure and lever are inherited from the shipped pose and the console is pulled toward the canonical drawing.",
+        "Keyed the chroma field locally with a soft matte and despill, resampled from 1024x1280 to 680x850 and registered by scale and translation against the rest pose's console box and plinth (normalised cross-correlation).",
+        "Replaced the box and plinth with the console from management-rest-pose, pasted pixel for pixel, so the fixed furniture is identical in every pose by construction rather than by careful copying: 0 of 46,169 opaque console pixels differ from the rest pose. The lever shaft and everything above the box top stay as generated because the lever moves. See docs/art/concepts/ai-first-experiment-2026-12/polish_console.py.",
+        "The full-resolution pre-matte master is kept at docs/art/production/sources/management-lifting-pose-v2-chroma.png."
       ],
       "licence": "CC-BY-SA-4.0",
-      "replacement": "awaiting-human-authorship",
-      "replacementNotes": "Production-approved on 16 August 2026 following the maintainer's perceptual acceptance of the four-state progression in play, after its console was registered to match the other three states. Identity-critical work approved without a human refinement pass, as recorded on issue #22. The riveted console is nominally fixed furniture but is redrawn by the generator in each state, its plinth measuring between 152 and 158 pixels across the four; position was registered by translation, the drawn object itself was not reconciled. AI-generated under maintainer art direction and integrated without a human repainting pass, so its human authorship is thin; that is recorded as a known limitation of this release rather than resolved."
+      "replacement": "awaiting-replacement",
+      "replacementNotes": "Regenerated on 2 December 2026 as part of issues #37 and #27: the riveted console is now the rest pose's console composited unchanged into this pose. Management was re-drawn by the generator, so details of expression and costume differ from the previous drawing and need checking against the production sheet in play. Awaiting the maintainer's perceptual acceptance in play before it can be marked production-approved; that is a human judgement and is not inferred from the automated checks. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
     },
     {
       "id": "the-alarm-resistance-states-rest",
@@ -202,64 +202,58 @@
       "id": "the-alarm-resistance-states-early-pressure",
       "file": "episodes/the-alarm/resistance-states/early-pressure.png",
       "origin": "ai-generated",
-      "status": "production-approved",
-      "creator": "OpenArt AI image generation, directed by the project maintainer",
-      "generatedAt": "2026-08-15",
-      "generationTool": "OpenArt AI, 4096x4096 four-quadrant sheet on a flat chroma field, local chroma-key removal and registration",
-      "prompt": "Regenerate the four resistance states of The Alarm as one consistent bed drawn four times, progressively levered up from the head while the foot stays on the floor; this quadrant is the early-lift state, the head raised and the grip tightening. Keep the frame, posts, mattress and proportions identical across all four; vary only the angle, the duvet and the occupant. Isolated on flat chroma with no room, text, logo or watermark.",
+      "status": "prototype-placeholder",
+      "creator": "OpenArt AI image generation (GPT Image 2), directed by the project maintainer and Claude",
+      "generatedAt": "2026-12-02",
+      "generationTool": "OpenArt AI MCP connector, GPT Image 2 image-to-image (high quality, 2K tier, 1:1, 1360x1360), local chroma-key removal and registration",
+      "prompt": "Edit this exact image. Keep the identical bed, wooden frame, mattress, duvet, pillow and character, drawn at the same size, proportions, line style and colours, on a flat pure green background, with the whole bed in the lower-left of a square canvas exactly as in the reference. Rotate the whole bed rigidly, about the bottom of its LEFT leg, by 10 degrees so the right-hand headboard end lifts slightly; the left foot stays on the same spot. The bed does not stretch or change shape. The character is now alert: one hand gripping the edge of the duvet, brow furrowed, a single bead of sweat. No floor, no shadow, no text. Reference: the shipped rest-state bed (the-alarm-resistance-states-rest) flattened onto #00ff00.",
       "edits": [
-        "Keyed the chroma field locally with a soft matte and a despill that pulls green back to what the surrounding red and blue justify.",
-        "Split the 4096x4096 sheet into four 2048x2048 quadrants.",
-        "Normalised on the timber frame rather than the whole silhouette, because the duvet and occupant legitimately change shape between states while the frame does not.",
-        "Area-averaged down onto a 900 by 900 canvas, every source pixel contributing, so a roughly threefold reduction supersamples rather than aliases.",
-        "Registered the foot-end post base to a single canvas point shared by all four states, so the bed pivots on the foot it stands on instead of drifting between drawings.",
-        "Left the drawn angle intact. The artwork carries the lift and the engine keeps only a small continuous creep, so no state was resampled by rotation."
+        "Generated two variants per state from the shipped rest-state bed as the single image-to-image reference, so the bed, character and line style are inherited rather than redrawn; this variant was selected by the maintainer's direction from the two.",
+        "Keyed the chroma field locally with a soft matte and despill, then registered by a scale and translation (no rotation) so the planted foot sits within 2 pixels of the rest state at (176, 766) and the bed matches the rest state's size; see docs/art/concepts/ai-first-experiment-2026-12/register_bed.py.",
+        "Fitted the drawn tilt by rotating the result about the pivot until it overlaps the rest-state silhouette best: 7.1 degrees, recorded as drawnAngleDegrees in the skin.",
+        "The full-resolution pre-matte master is kept at docs/art/production/sources/bed-early-pressure-v2-chroma.png."
       ],
       "licence": "CC-BY-SA-4.0",
-      "replacement": "awaiting-human-authorship",
-      "replacementNotes": "Production-approved on 16 August 2026 following the maintainer's perceptual acceptance of the bed animation in play. Second-generation resistance states with corrected and measured geometry: timber frame length varies 0.2 percent across the four and the foot pivot is identical in all of them. These states depict the protagonist and are therefore identity-critical work approved without the human refinement pass that AGENTS.md and issue #22 prefer; that decision and its reasoning are recorded on issue #22. AI-generated under maintainer art direction and integrated without a human repainting pass, so its human authorship is thin; that is recorded as a known limitation of this release rather than resolved."
+      "replacement": "awaiting-replacement",
+      "replacementNotes": "Regenerated on 2 December 2026 as part of issue #37 so the bed is a rigid object tilted about one planted foot rather than redrawn per state; it overlaps the rest-state bed far more closely than the previous drawing once un-tilted. Awaiting the maintainer's perceptual acceptance in play before it can be marked production-approved; that is a human judgement and is not inferred from the automated checks. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
     },
     {
       "id": "the-alarm-resistance-states-high-pressure",
       "file": "episodes/the-alarm/resistance-states/high-pressure.png",
       "origin": "ai-generated",
-      "status": "production-approved",
-      "creator": "OpenArt AI image generation, directed by the project maintainer",
-      "generatedAt": "2026-08-15",
-      "generationTool": "OpenArt AI, 4096x4096 four-quadrant sheet on a flat chroma field, local chroma-key removal and registration",
-      "prompt": "Regenerate the four resistance states of The Alarm as one consistent bed drawn four times, progressively levered up from the head while the foot stays on the floor; this quadrant is the high-danger state, steeply raised, the duvet bunched and the occupant straining. Keep the frame, posts, mattress and proportions identical across all four; vary only the angle, the duvet and the occupant. Isolated on flat chroma with no room, text, logo or watermark.",
+      "status": "prototype-placeholder",
+      "creator": "OpenArt AI image generation (GPT Image 2), directed by the project maintainer and Claude",
+      "generatedAt": "2026-12-02",
+      "generationTool": "OpenArt AI MCP connector, GPT Image 2 image-to-image (high quality, 2K tier, 1:1, 1360x1360), local chroma-key removal and registration",
+      "prompt": "Edit this exact image. Keep the identical bed, wooden frame, mattress, duvet, pillow and character, drawn at the same size, proportions, line style and colours, on a flat pure green background, with the whole bed in the lower-left of a square canvas exactly as in the reference. Rotate the whole bed rigidly, about the bottom of its LEFT leg, by 20 degrees so the right-hand headboard end lifts; the left foot stays on the same spot. The bed does not stretch, bow or change shape. The character grips the duvet with both fists, teeth gritted, visibly straining, a couple of sweat drops. No floor, no shadow, no text. Reference: the shipped rest-state bed (the-alarm-resistance-states-rest) flattened onto #00ff00.",
       "edits": [
-        "Keyed the chroma field locally with a soft matte and a despill that pulls green back to what the surrounding red and blue justify.",
-        "Split the 4096x4096 sheet into four 2048x2048 quadrants.",
-        "Normalised on the timber frame rather than the whole silhouette, because the duvet and occupant legitimately change shape between states while the frame does not.",
-        "Area-averaged down onto a 900 by 900 canvas, every source pixel contributing, so a roughly threefold reduction supersamples rather than aliases.",
-        "Registered the foot-end post base to a single canvas point shared by all four states, so the bed pivots on the foot it stands on instead of drifting between drawings.",
-        "Left the drawn angle intact. The artwork carries the lift and the engine keeps only a small continuous creep, so no state was resampled by rotation."
+        "Generated two variants per state from the shipped rest-state bed as the single image-to-image reference, so the bed, character and line style are inherited rather than redrawn; this variant was selected by the maintainer's direction from the two.",
+        "Keyed the chroma field locally with a soft matte and despill, then registered by a scale and translation (no rotation) so the planted foot sits within 2 pixels of the rest state at (176, 766) and the bed matches the rest state's size; see docs/art/concepts/ai-first-experiment-2026-12/register_bed.py.",
+        "Fitted the drawn tilt by rotating the result about the pivot until it overlaps the rest-state silhouette best: 12.9 degrees, recorded as drawnAngleDegrees in the skin.",
+        "The full-resolution pre-matte master is kept at docs/art/production/sources/bed-high-pressure-v2-chroma.png."
       ],
       "licence": "CC-BY-SA-4.0",
-      "replacement": "awaiting-human-authorship",
-      "replacementNotes": "Production-approved on 16 August 2026 following the maintainer's perceptual acceptance of the bed animation in play. Second-generation resistance states with corrected and measured geometry: timber frame length varies 0.2 percent across the four and the foot pivot is identical in all of them. These states depict the protagonist and are therefore identity-critical work approved without the human refinement pass that AGENTS.md and issue #22 prefer; that decision and its reasoning are recorded on issue #22. AI-generated under maintainer art direction and integrated without a human repainting pass, so its human authorship is thin; that is recorded as a known limitation of this release rather than resolved."
+      "replacement": "awaiting-replacement",
+      "replacementNotes": "Regenerated on 2 December 2026 as part of issue #37 so the bed is a rigid object tilted about one planted foot rather than redrawn per state; it overlaps the rest-state bed far more closely than the previous drawing once un-tilted. Awaiting the maintainer's perceptual acceptance in play before it can be marked production-approved; that is a human judgement and is not inferred from the automated checks. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
     },
     {
       "id": "the-alarm-resistance-states-final-pressure",
       "file": "episodes/the-alarm/resistance-states/final-pressure.png",
       "origin": "ai-generated",
-      "status": "production-approved",
-      "creator": "OpenArt AI image generation, directed by the project maintainer",
-      "generatedAt": "2026-08-15",
-      "generationTool": "OpenArt AI, 4096x4096 four-quadrant sheet on a flat chroma field, local chroma-key removal and registration",
-      "prompt": "Regenerate the four resistance states of The Alarm as one consistent bed drawn four times, progressively levered up from the head while the foot stays on the floor; this quadrant is the near-verticalisation state, close to vertical, teeth bared and sweat showing. Keep the frame, posts, mattress and proportions identical across all four; vary only the angle, the duvet and the occupant. Isolated on flat chroma with no room, text, logo or watermark.",
+      "status": "prototype-placeholder",
+      "creator": "OpenArt AI image generation (GPT Image 2), directed by the project maintainer and Claude",
+      "generatedAt": "2026-12-02",
+      "generationTool": "OpenArt AI MCP connector, GPT Image 2 image-to-image (high quality, 2K tier, 1:1, 1360x1360), local chroma-key removal and registration",
+      "prompt": "Edit this exact image. Keep the identical bed, wooden frame, mattress, duvet, pillow and character, drawn at the same size, proportions, line style and colours, on a flat pure green background, with the whole bed in the lower-left of a square canvas exactly as in the reference. Rotate the whole bed rigidly, about the bottom of its LEFT leg, by 30 degrees so the right-hand headboard end is lifted high; the left foot stays on the same spot. The bed does not stretch, bow or change shape. The character is sliding down the tilted mattress, clinging to the duvet with both fists, snarling in desperate effort, hair wild, several sweat drops flying. No floor, no shadow, no text. Reference: the shipped rest-state bed (the-alarm-resistance-states-rest) flattened onto #00ff00.",
       "edits": [
-        "Keyed the chroma field locally with a soft matte and a despill that pulls green back to what the surrounding red and blue justify.",
-        "Split the 4096x4096 sheet into four 2048x2048 quadrants.",
-        "Normalised on the timber frame rather than the whole silhouette, because the duvet and occupant legitimately change shape between states while the frame does not.",
-        "Area-averaged down onto a 900 by 900 canvas, every source pixel contributing, so a roughly threefold reduction supersamples rather than aliases.",
-        "Registered the foot-end post base to a single canvas point shared by all four states, so the bed pivots on the foot it stands on instead of drifting between drawings.",
-        "Left the drawn angle intact. The artwork carries the lift and the engine keeps only a small continuous creep, so no state was resampled by rotation."
+        "Generated two variants per state from the shipped rest-state bed as the single image-to-image reference, so the bed, character and line style are inherited rather than redrawn; this variant was selected by the maintainer's direction from the two.",
+        "Keyed the chroma field locally with a soft matte and despill, then registered by a scale and translation (no rotation) so the planted foot sits within 2 pixels of the rest state at (176, 766) and the bed matches the rest state's size; see docs/art/concepts/ai-first-experiment-2026-12/register_bed.py.",
+        "Fitted the drawn tilt by rotating the result about the pivot until it overlaps the rest-state silhouette best: 21.7 degrees, recorded as drawnAngleDegrees in the skin.",
+        "The full-resolution pre-matte master is kept at docs/art/production/sources/bed-final-pressure-v2-chroma.png."
       ],
       "licence": "CC-BY-SA-4.0",
-      "replacement": "awaiting-human-authorship",
-      "replacementNotes": "Production-approved on 16 August 2026 following the maintainer's perceptual acceptance of the bed animation in play. Second-generation resistance states with corrected and measured geometry: timber frame length varies 0.2 percent across the four and the foot pivot is identical in all of them. These states depict the protagonist and are therefore identity-critical work approved without the human refinement pass that AGENTS.md and issue #22 prefer; that decision and its reasoning are recorded on issue #22. AI-generated under maintainer art direction and integrated without a human repainting pass, so its human authorship is thin; that is recorded as a known limitation of this release rather than resolved."
+      "replacement": "awaiting-replacement",
+      "replacementNotes": "Regenerated on 2 December 2026 as part of issue #37 so the bed is a rigid object tilted about one planted foot rather than redrawn per state; it overlaps the rest-state bed far more closely than the previous drawing once un-tilted. Awaiting the maintainer's perceptual acceptance in play before it can be marked production-approved; that is a human judgement and is not inferred from the automated checks. Authorship is AI-generated under maintainer direction, selection and registration, without a human repainting pass, and is disclosed as such (AGENTS.md artwork rule 9); the copyright limitation recorded on issue #21 applies."
     }
   ]
 }
