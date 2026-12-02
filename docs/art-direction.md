@@ -7,8 +7,9 @@ intended enactment is the campaign **The Monday Uprising** and its first episode
 **The Alarm**. It is a deliberate brief rather than final perceptual acceptance:
 asset production, integration and maintainer playtesting may reveal changes
 that should be recorded here. The first public release ships this brief as
-enacted; a production release additionally requires the human authorship of
-identity-critical work that the artwork rules ask for.
+enacted; a production release additionally requires identity-critical artwork that is
+consistent, registered and fully provenanced, with its AI-generated authorship
+stated plainly.
 
 This first enactment establishes a coherent production interpretation for those
 authored works; it does not permanently prescribe one visual treatment for
@@ -149,7 +150,9 @@ The first production draft must be reviewed for recognisable characters,
 likenesses, logos, branding, signatures, watermarks, suspiciously specific
 similarities and generation artefacts. Identity-critical assets—especially the
 player, Management and public identity—require meaningful maintainer art
-direction and human refinement before production approval.
+direction, careful selection and editing, and consistency with the accepted
+production sheets before production approval. Human repainting is welcome but
+not required.
 
 The release-readiness rules, including the no-placeholders invariant, are in
 [Release process](release-process.md).

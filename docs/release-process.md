@@ -15,8 +15,11 @@ applies to it without exception.
 
 A **production release** is a public release that additionally satisfies the
 [no-placeholders invariant](#no-placeholders-invariant): nothing provisional
-remains, and identity-critical work carries the human authorship the artwork
-rules ask for. No version below `1.0.0` may claim it; see
+remains, and identity-critical artwork is consistent, correctly registered and
+fully provenanced, with its authorship stated plainly. Human authorship is not a
+precondition: since 2 December 2026 the project's production artwork is AI-generated
+under maintainer direction (artwork rules 7 and 9 in `AGENTS.md`), and a production
+release says so rather than concealing it. No version below `1.0.0` may claim it; see
 [Versioning](#versioning) for what the number does and does not say.
 
 The distinction exists so that shipping is not held hostage to perfection, and

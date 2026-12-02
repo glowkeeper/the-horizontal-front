@@ -47,10 +47,11 @@ rather than work being kept quiet.
 
 **Committed.** Finish the content that already exists. One campaign, one episode, brought to production quality. Adding more content is not part of it.
 
-*Help wanted:* Production audio and human artwork refinement are both wanted,
-and both are currently the hardest things for the project to staff.
+*Help wanted:* Production audio is wanted and is the hardest thing for the
+project to staff. An artist's work is also welcome, but artwork no longer
+waits for one.
 
-- [#37 Bring Management and the protagonist to production authorship](https://github.com/glowkeeper/the-horizontal-front/issues/37)
+- [#37 Bring Management and the protagonist to production quality with AI-generated art](https://github.com/glowkeeper/the-horizontal-front/issues/37)
   - [#27 Reconcile Management's fixed console across the four pose states](https://github.com/glowkeeper/the-horizontal-front/issues/27)
 - [#38 Complete and accept the production audio](https://github.com/glowkeeper/the-horizontal-front/issues/38)
 - [#39 Playtest The Alarm with representative players](https://github.com/glowkeeper/the-horizontal-front/issues/39)
@@ -110,11 +111,13 @@ pass tuned by a maintainer working without a sound designer, and it needs
 someone who actually knows what they are doing. See
 [#38](https://github.com/glowkeeper/the-horizontal-front/issues/38).
 
-**Human artwork.** The current character art is AI-generated under maintainer
-direction, integrated without a human repainting pass. That is published as a
-known limitation rather than concealed, and it is the specific reason the live
-release is numbered `0.2.x` rather than `1.0.0`. See
-[#37](https://github.com/glowkeeper/the-horizontal-front/issues/37).
+**Human artwork.** The character art is AI-generated under maintainer
+direction, and from 2 December 2026 that is the intended production route,
+because no artist has been available. It is published as a known limitation
+rather than concealed, and it no longer holds back `1.0.0`; the remaining art
+work is consistency and registration, tracked in
+[#37](https://github.com/glowkeeper/the-horizontal-front/issues/37). An artist's
+contribution is still welcome and would replace the generated assets it covers.
 
 **Playtesting.** One person who knows where every note falls cannot tell whether
 the joke lands. See
