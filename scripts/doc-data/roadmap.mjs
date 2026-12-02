@@ -42,10 +42,11 @@ export const roadmap = {
         "Finish the content that already exists. One campaign, one episode, "
         + "brought to production quality. Adding more content is not part of it.",
       help:
-        "Production audio and human artwork refinement are both wanted, and "
-        + "both are currently the hardest things for the project to staff.",
+        "Production audio is wanted and is the hardest thing for the project "
+        + "to staff. An artist's work is also welcome, but artwork no longer "
+        + "waits for one.",
       children: [
-        [37, "Bring Management and the protagonist to production authorship", [
+        [37, "Bring Management and the protagonist to production quality with AI-generated art", [
           [27, "Reconcile Management's fixed console across the four pose states"],
         ]],
         [38, "Complete and accept the production audio"],

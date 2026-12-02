@@ -41,6 +41,8 @@ resampled and matted derivatives, so this is where to start any refinement pass
 or any re-export at a different size. Keeping the masters here is what makes it
 safe to resample the shipped copies.
 
+Production artwork is now made by AI generation under maintainer direction, because no artist has been available (decision of 2 December 2026; see artwork rules 7 and 9 in `AGENTS.md`). The commission briefs below are therefore an open offer to any artist who does come forward, not a plan the project is waiting on.
+
 `commissions/` holds the working briefs handed to an artist bringing a specific
 body of artwork to production authorship. A brief names the assets in scope,
 the treatment each receives, the technical contract they must satisfy and the

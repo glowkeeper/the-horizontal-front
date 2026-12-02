@@ -10,9 +10,12 @@ no new ones.
 It exists because the artwork currently in the game was AI-generated under the
 maintainer's direction and integrated without a human repainting pass. That was
 accepted deliberately and published as a known limitation rather than concealed,
-and it is the reason the released version is numbered `0.2.x` rather than
-`1.0.0`. Replacing that thin authorship with real human authorship is the last
-creative item on the path to a production release.
+and it was originally the reason the released version was numbered `0.2.x`
+rather than `1.0.0`. On 2 December 2026 the project stopped treating human
+authorship as a release requirement, because no artist has been available; the
+thin authorship remains published as a known limitation. This brief stays open
+as an offer: an artist's work is welcome and would replace the AI-generated
+assets it covers, but nothing on the path to `1.0.0` waits for it.
 
 This brief is also a pilot. The project intends to open campaign authoring to
 outside contributors, and this document is the first attempt at the artefact a
