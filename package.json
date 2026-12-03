@@ -56,7 +56,7 @@
     "marked": "^16.4.2",
     "typescript": "^7.0.2",
     "vite": "^8.2.1",
-    "vitest": "^4.1.10"
+    "vitest": "^4.1.12"
   },
   "overrides": {
     "playwright-core": "1.62.0-alpha-1783623505000"
