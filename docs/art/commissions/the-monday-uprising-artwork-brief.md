@@ -41,14 +41,13 @@ and Management production sheets. Those are the authority for what a character
 looks like.
 
 **Start from the masters, not from the game files.** The maintainer will send you
-`docs/art/production/sources/`, which holds the full-resolution originals the shipped images were made from, before
-they were cut out and shrunk: the bed and duvet atlas, both Management poses,
-the protagonist cut-outs and the office incursion, each still on the flat
-colour field it was drawn against. The files in the game are resampled,
-matted derivatives of these. For every asset you are refining rather than
-redrawing, open the master — refining the shipped copy means working on a
-smaller, already-degraded version of a picture you could have had at full
-size.
+the full-resolution originals from `docs/art/production/sources/`, from which
+the shipped images were cut out and shrunk: the three pressure states of the bed,
+the four Management poses and the office incursion, each still on the flat colour
+field it was drawn against. The files in the game are resampled, matted
+derivatives of these. For every asset you are refining rather than redrawing,
+open the master where there is one — refining the shipped copy means working on a
+smaller, already-degraded version of a picture you could have had at full size.
 
 ## The job
 
@@ -197,7 +196,7 @@ strain, the grip — never from the whole composition having shifted inside its
 canvas. Set up one file with the pivot marked, and draw all four states in it.
 
 Each state is drawn with the bed **already tilted**. The skin records how much:
-0°, −15.7°, −19.9° and −28.2°. The engine then rotates only the remainder needed
+0°, −7.1°, −12.9° and −21.7°. The engine then rotates only the remainder needed
 to reach whatever tilt the current danger level calls for, up to −34°. If you
 draw the four tilts differently — which is completely fine, and you may find
 better angles — **measure what you actually drew and say so**, because those four
